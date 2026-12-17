@@ -1,6 +1,6 @@
 print("Hello, Git!")
 
-name = "Mahya"
+name = "Alice"
 
 print(f"welcome, {name}!")
 
